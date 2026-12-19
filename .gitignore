@@ -2,3 +2,5 @@
 *.pem
 *.key
 .secrets.txt
+logs/
+scratch/
